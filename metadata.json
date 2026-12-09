@@ -1,0 +1,6 @@
+{
+  "name": "Matrix Apex",
+  "description": "High-speed offline Android File Manager, USB OTG read/write hub, VLC-style video player, Musicolet-inspired music player, archive explorer, and PDF/document viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
